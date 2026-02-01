@@ -1,0 +1,214 @@
+transaction_id,customer_id,policy_number,insurance_type,state,incident_state,incident_city,claim_amount,fraud_risk_score,fraud_risk_bucket,fraud_reasons,reporting_delay_days,policy_age_days_at_loss
+TXN00000669,A00002243,PLC00009525,Life,CT,CT,Manchester,100000,25,High,"High claim-to-premium ratio, Missing vendor",5,1142
+TXN00001541,A00004095,PLC00006044,Life,CT,AR,Fayetteville,100000,25,High,"High claim-to-premium ratio, Missing vendor",5,3235
+TXN00004880,A00005276,PLC00005485,Life,AL,OK,Oklahoma City,100000,25,High,"High claim-to-premium ratio, Missing vendor",3,1215
+TXN00005508,A00005621,PLC00001752,Life,DC,CA,Whitmore,100000,25,High,"High claim-to-premium ratio, Missing vendor",5,2990
+TXN00007755,A00002744,PLC00001930,Life,DC,VT,Lunenburg,100000,25,High,"High claim-to-premium ratio, Missing vendor",1,3731
+TXN00009475,A00009073,PLC00003156,Life,TN,MA,Medway,100000,25,High,"High claim-to-premium ratio, Missing vendor",5,3760
+TXN00000073,A00000877,PLC00008900,Life,MD,FL,Panama City Beach,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,1793
+TXN00000175,A00003922,PLC00003892,Life,CO,MD,Severn,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,2972
+TXN00000425,A00001501,PLC00007172,Life,DC,TN,Nashville,99000,25,High,"High claim-to-premium ratio, Missing vendor",1,265
+TXN00000870,A00002902,PLC00000723,Life,CO,CO,Arvada,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,2965
+TXN00001573,A00005546,PLC00009444,Life,DC,AZ,Glendale,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,3113
+TXN00002409,A00008780,PLC00000870,Life,CT,GA,Savannah,99000,25,High,"High claim-to-premium ratio, Missing vendor",3,3401
+TXN00003176,A00001312,PLC00009713,Life,GA,KY,Louisville,99000,25,High,"High claim-to-premium ratio, Missing vendor",0,3204
+TXN00003850,A00004274,PLC00004960,Life,GA,AZ,Glendale,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,2687
+TXN00005308,A00003351,PLC00004131,Life,VT,MD,Glen Burnie,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,870
+TXN00006332,A00003959,PLC00005094,Life,CT,TN,Nashville,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,1031
+TXN00007555,A00001648,PLC00002508,Life,CO,CA,Berkeley,99000,25,High,"High claim-to-premium ratio, Missing vendor",2,3529
+TXN00008052,A00006655,PLC00001623,Life,MA,AL,Montgomery,99000,25,High,"High claim-to-premium ratio, Missing vendor",1,750
+TXN00008231,A00004341,PLC00004487,Life,GA,AR,Fayetteville,99000,25,High,"High claim-to-premium ratio, Missing vendor",5,2962
+TXN00009848,A00003126,PLC00001152,Life,TN,MA,Bourne,99000,25,High,"High claim-to-premium ratio, Missing vendor",0,2977
+TXN00001392,A00009817,PLC00007096,Life,CA,CT,Manchester,98000,25,High,"High claim-to-premium ratio, Missing vendor",2,901
+TXN00002878,A00007831,PLC00003858,Life,OK,VT,Alburgh,98000,25,High,"High claim-to-premium ratio, Missing vendor",1,1789
+TXN00005933,A00004460,PLC00001202,Life,CT,TN,Nashville,98000,25,High,"High claim-to-premium ratio, Missing vendor",5,2805
+TXN00008295,A00007800,PLC00006832,Life,AL,CA,Oakland,98000,25,High,"High claim-to-premium ratio, Missing vendor",5,834
+TXN00000547,A00003350,PLC00000103,Life,CA,CA,Berkeley,97000,25,High,"High claim-to-premium ratio, Missing vendor",5,2231
+TXN00003563,A00000397,PLC00007031,Life,AR,CA,Fremont,97000,25,High,"High claim-to-premium ratio, Missing vendor",0,3674
+TXN00000066,A00000261,PLC00006979,Life,KY,CT,Manchester,96000,25,High,"High claim-to-premium ratio, Missing vendor",2,3386
+TXN00009184,A00009438,PLC00001680,Life,MA,CT,Manchester,96000,25,High,"High claim-to-premium ratio, Missing vendor",2,2460
+TXN00000606,A00009352,PLC00009147,Life,FL,AR,Conway,95000,25,High,"High claim-to-premium ratio, Missing vendor",0,2162
+TXN00003934,A00002656,PLC00003249,Life,OK,VT,Colchester,95000,25,High,"High claim-to-premium ratio, Missing vendor",0,1385
+TXN00005940,A00001531,PLC00009565,Life,CT,AL,Montgomery,95000,25,High,"High claim-to-premium ratio, Missing vendor",5,1274
+TXN00006679,A00001752,PLC00006950,Life,MD,AL,Montgomery,95000,25,High,"High claim-to-premium ratio, Missing vendor",2,2707
+TXN00007162,A00000765,PLC00003650,Life,CT,KY,Louisville,95000,25,High,"High claim-to-premium ratio, Missing vendor",5,1818
+TXN00008898,A00005633,PLC00003661,Life,CO,VT,Chester,95000,25,High,"High claim-to-premium ratio, Missing vendor",0,658
+TXN00009358,A00009657,PLC00009383,Life,CA,CA,Hayward,95000,25,High,"High claim-to-premium ratio, Missing vendor",5,3728
+TXN00009930,A00002804,PLC00007200,Life,CT,TN,Nashville,95000,25,High,"High claim-to-premium ratio, Missing vendor",5,3444
+TXN00007104,A00009061,PLC00000860,Life,MA,FL,Panama City,94000,25,High,"High claim-to-premium ratio, Missing vendor",3,1711
+TXN00007272,A00002791,PLC00009627,Life,CA,OK,Noble,94000,25,High,"High claim-to-premium ratio, Missing vendor",3,3817
+TXN00002804,A00003060,PLC00006635,Life,AL,OK,Oklahoma City,93000,25,High,"High claim-to-premium ratio, Missing vendor",0,2617
+TXN00002949,A00008163,PLC00003197,Life,CA,TN,Nashville,93000,25,High,"High claim-to-premium ratio, Missing vendor",5,1794
+TXN00003439,A00001286,PLC00003001,Life,VT,CA,Alameda,93000,25,High,"High claim-to-premium ratio, Missing vendor",5,3405
+TXN00005027,A00001903,PLC00008841,Life,AZ,CT,Manchester,93000,25,High,"High claim-to-premium ratio, Missing vendor",5,2505
+TXN00005851,A00003433,PLC00009317,Life,OK,AL,Montgomery,93000,25,High,"High claim-to-premium ratio, Missing vendor",2,2529
+TXN00006075,A00005612,PLC00006708,Life,CT,TN,Nashville,93000,25,High,"High claim-to-premium ratio, Missing vendor",5,3520
+TXN00009850,A00002682,PLC00002647,Life,VT,CO,Arvada,93000,25,High,"High claim-to-premium ratio, Missing vendor",5,996
+TXN00000460,A00005153,PLC00005943,Life,VT,DC,Washington,92000,25,High,"High claim-to-premium ratio, Missing vendor",5,1060
+TXN00001275,A00008133,PLC00002305,Life,AZ,CT,Manchester,92000,25,High,"High claim-to-premium ratio, Missing vendor",0,1800
+TXN00001699,A00001606,PLC00000148,Life,CO,KY,Louisville,92000,25,High,"High claim-to-premium ratio, Missing vendor",5,324
+TXN00002779,A00005085,PLC00006224,Life,AK,AZ,Glendale,92000,25,High,"High claim-to-premium ratio, Missing vendor",5,1495
+TXN00002996,A00007688,PLC00005975,Life,AK,FL,Panama City,92000,25,High,"High claim-to-premium ratio, Missing vendor",3,508
+TXN00004168,A00005238,PLC00007884,Life,CT,AL,Montgomery,92000,25,High,"High claim-to-premium ratio, Missing vendor",5,2827
+TXN00006831,A00008923,PLC00003856,Life,AK,VT,Stratton,92000,25,High,"High claim-to-premium ratio, Missing vendor",0,537
+TXN00007884,A00003841,PLC00007137,Life,DC,CA,Concord,92000,25,High,"High claim-to-premium ratio, Missing vendor",5,2735
+TXN00004348,A00008074,PLC00009366,Life,MA,DC,Washington,91000,25,High,"High claim-to-premium ratio, Missing vendor",5,3236
+TXN00007562,A00004853,PLC00007644,Life,KY,CA,San Leandro,91000,25,High,"High claim-to-premium ratio, Missing vendor",2,3049
+TXN00008626,A00000597,PLC00005170,Life,AK,CA,Oakland,91000,25,High,"High claim-to-premium ratio, Missing vendor",1,1994
+TXN00009832,A00005833,PLC00000274,Life,TN,DC,Washington,91000,25,High,"High claim-to-premium ratio, Missing vendor",0,2024
+TXN00000161,A00005805,PLC00007092,Life,CT,MA,Dracut,90000,25,High,"High claim-to-premium ratio, Missing vendor",5,3092
+TXN00002363,A00000053,PLC00002748,Life,AZ,CO,Pueblo,90000,25,High,"High claim-to-premium ratio, Missing vendor",3,1419
+TXN00003109,A00004419,PLC00002975,Life,DC,TN,Nashville,90000,25,High,"High claim-to-premium ratio, Missing vendor",5,422
+TXN00004188,A00009196,PLC00006802,Life,AL,CT,Manchester,90000,25,High,"High claim-to-premium ratio, Missing vendor",5,2693
+TXN00007443,A00002136,PLC00006987,Life,FL,AK,Kenai,90000,25,High,"High claim-to-premium ratio, Missing vendor",5,3232
+TXN00008739,A00000107,PLC00002705,Life,MA,OK,Oklahoma City,90000,25,High,"High claim-to-premium ratio, Missing vendor",0,1155
+TXN00008907,A00005101,PLC00002908,Life,AK,AL,Montgomery,90000,25,High,"High claim-to-premium ratio, Missing vendor",0,2320
+TXN00009844,A00003838,PLC00004088,Life,FL,CO,Arvada,90000,25,High,"High claim-to-premium ratio, Missing vendor",3,2289
+TXN00000518,A00004338,PLC00009958,Life,VT,AK,Anchorage,89000,25,High,"High claim-to-premium ratio, Missing vendor",3,2165
+TXN00002911,A00001689,PLC00005053,Life,CO,FL,Lynn Haven,89000,25,High,"High claim-to-premium ratio, Missing vendor",5,2714
+TXN00003209,A00001794,PLC00007375,Life,AZ,MD,Crownsville,89000,25,High,"High claim-to-premium ratio, Missing vendor",5,3052
+TXN00004142,A00006725,PLC00002717,Life,AR,MA,Foxborough,89000,25,High,"High claim-to-premium ratio, Missing vendor",0,1843
+TXN00008846,A00002805,PLC00000887,Life,CT,GA,Thunderbolt,89000,25,High,"High claim-to-premium ratio, Missing vendor",0,1459
+TXN00009057,A00008203,PLC00000338,Life,KY,GA,Pooler,89000,25,High,"High claim-to-premium ratio, Missing vendor",3,2535
+TXN00005543,A00007776,PLC00004496,Life,OK,CT,Manchester,88000,25,High,"High claim-to-premium ratio, Missing vendor",5,736
+TXN00006947,A00009120,PLC00008374,Life,FL,VT,Woodbury,88000,25,High,"High claim-to-premium ratio, Missing vendor",5,3513
+TXN00009204,A00008463,PLC00001570,Life,OK,AL,Montgomery,88000,25,High,"High claim-to-premium ratio, Missing vendor",0,3890
+TXN00000953,A00007558,PLC00000386,Life,CA,GA,Savannah,86000,25,High,"High claim-to-premium ratio, Missing vendor",5,977
+TXN00004563,A00005058,PLC00006343,Life,CT,AL,Montgomery,86000,25,High,"High claim-to-premium ratio, Missing vendor",3,3396
+TXN00008407,A00000713,PLC00003677,Life,CO,TN,Nashville,86000,25,High,"High claim-to-premium ratio, Missing vendor",3,2626
+TXN00009032,A00009874,PLC00007361,Life,GA,CA,Bakersfield,86000,25,High,"High claim-to-premium ratio, Missing vendor",0,1130
+TXN00005622,A00002209,PLC00004401,Life,CO,CA,Oakland,85000,25,High,"High claim-to-premium ratio, Missing vendor",0,1280
+TXN00007157,A00004474,PLC00003673,Life,OK,CA,Yucaipa,85000,25,High,"High claim-to-premium ratio, Missing vendor",2,708
+TXN00007346,A00007473,PLC00001794,Life,AZ,VT,Thetford,85000,25,High,"High claim-to-premium ratio, Missing vendor",0,1071
+TXN00008015,A00004842,PLC00005755,Life,AZ,AL,Montgomery,85000,25,High,"High claim-to-premium ratio, Missing vendor",5,3605
+TXN00004176,A00007322,PLC00003725,Life,VT,CO,Arvada,84000,25,High,"High claim-to-premium ratio, Missing vendor",2,2859
+TXN00008309,A00009214,PLC00001325,Life,GA,OK,Oklahoma City,84000,25,High,"High claim-to-premium ratio, Missing vendor",0,3187
+TXN00008795,A00002687,PLC00002496,Life,AR,GA,Savannah,84000,25,High,"High claim-to-premium ratio, Missing vendor",5,1120
+TXN00001180,A00002811,PLC00007516,Life,CT,CT,Manchester,83000,25,High,"High claim-to-premium ratio, Missing vendor",5,3122
+TXN00001488,A00005106,PLC00009847,Life,AZ,TN,Nashville,83000,25,High,"High claim-to-premium ratio, Missing vendor",3,2473
+TXN00001959,A00002313,PLC00007623,Life,AK,TN,Nashville,83000,25,High,"High claim-to-premium ratio, Missing vendor",2,2449
+TXN00002357,A00005486,PLC00002703,Life,GA,AZ,Glendale,83000,25,High,"High claim-to-premium ratio, Missing vendor",1,1715
+TXN00002432,A00008852,PLC00001765,Life,DC,CO,Arvada,83000,25,High,"High claim-to-premium ratio, Missing vendor",1,2636
+TXN00003339,A00007072,PLC00003464,Life,GA,AR,Fayetteville,83000,25,High,"High claim-to-premium ratio, Missing vendor",5,661
+TXN00003452,A00000574,PLC00003333,Life,CA,GA,Savannah,83000,25,High,"High claim-to-premium ratio, Missing vendor",0,1774
+TXN00003580,A00005809,PLC00002729,Life,CT,KY,Louisville,83000,25,High,"High claim-to-premium ratio, Missing vendor",2,2586
+TXN00007290,A00000293,PLC00008532,Life,KY,MD,Millersville,83000,25,High,"High claim-to-premium ratio, Missing vendor",3,2594
+TXN00009054,A00006427,PLC00004827,Life,TN,DC,Washington,83000,25,High,"High claim-to-premium ratio, Missing vendor",5,2523
+TXN00003271,A00000267,PLC00002224,Life,TN,OK,Edmond,82000,25,High,"High claim-to-premium ratio, Missing vendor",5,2990
+TXN00003940,A00002341,PLC00000515,Life,VT,MA,Springfield,82000,25,High,"High claim-to-premium ratio, Missing vendor",0,2664
+TXN00003990,A00006686,PLC00007983,Life,FL,AZ,Glendale,82000,25,High,"High claim-to-premium ratio, Missing vendor",5,2569
+TXN00004651,A00006595,PLC00001514,Life,CT,OK,Oklahoma City,82000,25,High,"High claim-to-premium ratio, Missing vendor",0,770
+TXN00005166,A00002766,PLC00009742,Life,CA,CA,San Leandro,82000,25,High,"High claim-to-premium ratio, Missing vendor",0,3420
+TXN00006072,A00000205,PLC00008508,Life,AK,KY,Louisville,82000,25,High,"High claim-to-premium ratio, Missing vendor",1,3432
+TXN00006097,A00004669,PLC00000901,Life,TN,GA,Pooler,81000,25,High,"High claim-to-premium ratio, Missing vendor",0,3034
+TXN00000854,A00002778,PLC00006395,Life,CA,CT,Manchester,80000,25,High,"High claim-to-premium ratio, Missing vendor",5,1671
+TXN00001950,A00004777,PLC00008879,Life,KY,KY,Louisville,80000,25,High,"High claim-to-premium ratio, Missing vendor",5,348
+TXN00005503,A00009659,PLC00005095,Life,CA,AK,Anchorage,80000,25,High,"High claim-to-premium ratio, Missing vendor",5,2240
+TXN00005996,A00000066,PLC00005050,Life,MA,MD,Annapolis,80000,25,High,"High claim-to-premium ratio, Missing vendor",5,3645
+TXN00009528,A00005077,PLC00004903,Life,GA,GA,Savannah,80000,25,High,"High claim-to-premium ratio, Missing vendor",5,3386
+TXN00001917,A00001132,PLC00003724,Life,FL,OK,Edmond,79000,25,High,"High claim-to-premium ratio, Missing vendor",3,2289
+TXN00006111,A00006130,PLC00009522,Life,CA,GA,Savannah,79000,25,High,"High claim-to-premium ratio, Missing vendor",0,3215
+TXN00006466,A00002106,PLC00003583,Life,OK,CT,Manchester,79000,25,High,"High claim-to-premium ratio, Missing vendor",5,1249
+TXN00002919,A00006137,PLC00006973,Life,CO,FL,Lynn Haven,78000,25,High,"High claim-to-premium ratio, Missing vendor",5,2650
+TXN00003325,A00007398,PLC00005660,Life,AR,FL,Panama City Beach,78000,25,High,"High claim-to-premium ratio, Missing vendor",0,438
+TXN00003520,A00004943,PLC00001016,Life,CA,OK,Oklahoma City,78000,25,High,"High claim-to-premium ratio, Missing vendor",3,2169
+TXN00001258,A00002144,PLC00005981,Life,AL,CT,Manchester,77000,25,High,"High claim-to-premium ratio, Missing vendor",5,1081
+TXN00003332,A00006005,PLC00002427,Life,TN,OK,Oklahoma City,77000,25,High,"High claim-to-premium ratio, Missing vendor",5,3603
+TXN00006574,A00006835,PLC00008660,Life,MD,CO,Arvada,77000,25,High,"High claim-to-premium ratio, Missing vendor",3,3455
+TXN00004344,A00001983,PLC00003593,Life,OK,TN,Brentwood,76000,25,High,"High claim-to-premium ratio, Missing vendor",3,810
+TXN00005283,A00002116,PLC00004216,Life,AR,GA,Savannah,76000,25,High,"High claim-to-premium ratio, Missing vendor",0,2354
+TXN00003418,A00005083,PLC00009894,Life,AK,AZ,Litchfield Park,75000,25,High,"High claim-to-premium ratio, Missing vendor",5,3396
+TXN00003754,A00000744,PLC00007043,Life,KY,MD,Davidsonville,75000,25,High,"High claim-to-premium ratio, Missing vendor",5,2290
+TXN00005124,A00003397,PLC00005735,Life,OK,VT,Newport,75000,25,High,"High claim-to-premium ratio, Missing vendor",5,941
+TXN00005203,A00004009,PLC00005437,Life,CT,AZ,Glendale,75000,25,High,"High claim-to-premium ratio, Missing vendor",5,2652
+TXN00007692,A00009709,PLC00000085,Life,CT,VT,Colchester,75000,25,High,"High claim-to-premium ratio, Missing vendor",5,2612
+TXN00001430,A00008971,PLC00008377,Life,GA,CO,Arvada,74000,25,High,"High claim-to-premium ratio, Missing vendor",1,338
+TXN00007487,A00008868,PLC00000095,Life,DC,CA,San Jose,74000,25,High,"High claim-to-premium ratio, Missing vendor",2,860
+TXN00008484,A00000677,PLC00007888,Life,MA,AR,Fayetteville,73000,25,High,"High claim-to-premium ratio, Missing vendor",2,719
+TXN00000772,A00004173,PLC00008137,Life,MD,GA,Savannah,72000,25,High,"High claim-to-premium ratio, Missing vendor",5,3048
+TXN00004003,A00001241,PLC00002616,Life,AZ,FL,Tyndall Air Force Base,72000,25,High,"High claim-to-premium ratio, Missing vendor",5,3601
+TXN00004380,A00000069,PLC00005931,Life,MD,AR,Fayetteville,72000,25,High,"High claim-to-premium ratio, Missing vendor",5,759
+TXN00001582,A00008921,PLC00004403,Life,KY,MD,Glen Burnie,71000,25,High,"High claim-to-premium ratio, Missing vendor",5,1308
+TXN00004569,A00003939,PLC00003285,Life,AL,MA,Easthampton,71000,25,High,"High claim-to-premium ratio, Missing vendor",2,1826
+TXN00006677,A00005948,PLC00009760,Life,TN,CT,Manchester,70000,25,High,"High claim-to-premium ratio, Missing vendor",1,2658
+TXN00000036,A00003536,PLC00003499,Life,FL,MD,Pasadena,69000,25,High,"High claim-to-premium ratio, Missing vendor",5,2645
+TXN00001803,A00008546,PLC00000496,Life,VT,TN,Nashville,69000,25,High,"High claim-to-premium ratio, Missing vendor",1,1354
+TXN00005512,A00001293,PLC00009988,Life,GA,AZ,Glendale,69000,25,High,"High claim-to-premium ratio, Missing vendor",5,2326
+TXN00001624,A00003898,PLC00005982,Life,AZ,GA,Savannah,68000,25,High,"High claim-to-premium ratio, Missing vendor",5,3429
+TXN00008284,A00000601,PLC00006402,Life,KY,CO,Arvada,68000,25,High,"High claim-to-premium ratio, Missing vendor",5,3629
+TXN00006358,A00003131,PLC00005853,Life,VT,AR,Conway,67000,25,High,"High claim-to-premium ratio, Missing vendor",0,523
+TXN00009146,A00000638,PLC00009128,Life,CT,FL,Panama City,67000,25,High,"High claim-to-premium ratio, Missing vendor",0,2415
+TXN00002186,A00006678,PLC00005585,Life,DC,AK,Kenai,66000,25,High,"High claim-to-premium ratio, Missing vendor",1,957
+TXN00002975,A00005072,PLC00009041,Life,OK,CA,San Leandro,65000,25,High,"High claim-to-premium ratio, Missing vendor",5,1787
+TXN00004513,A00000551,PLC00007874,Life,AK,MA,Lexington,65000,25,High,"High claim-to-premium ratio, Missing vendor",0,3208
+TXN00005914,A00002871,PLC00009708,Life,KY,DC,Washington,65000,25,High,"High claim-to-premium ratio, Missing vendor",5,1050
+TXN00007644,A00000095,PLC00007368,Life,GA,FL,Panama City,64000,25,High,"High claim-to-premium ratio, Missing vendor",3,3317
+TXN00008770,A00005078,PLC00005503,Life,FL,CA,Piedmont,64000,25,High,"High claim-to-premium ratio, Missing vendor",2,2112
+TXN00006459,A00002906,PLC00004269,Life,MD,AK,Anchorage,63000,25,High,"High claim-to-premium ratio, Missing vendor",5,789
+TXN00001033,A00004987,PLC00006677,Life,CO,DC,Washington,62000,25,High,"High claim-to-premium ratio, Missing vendor",1,2401
+TXN00001918,A00006925,PLC00005546,Life,CA,OK,Oklahoma City,61000,25,High,"High claim-to-premium ratio, Missing vendor",0,797
+TXN00004147,A00000564,PLC00000029,Life,CO,KY,Louisville,61000,25,High,"High claim-to-premium ratio, Missing vendor",1,998
+TXN00006558,A00003010,PLC00007838,Life,AK,DC,Washington,61000,25,High,"High claim-to-premium ratio, Missing vendor",5,2608
+TXN00007559,A00001297,PLC00006774,Life,GA,CA,Hayward,61000,25,High,"High claim-to-premium ratio, Missing vendor",5,1017
+TXN00003025,A00001403,PLC00009270,Life,DC,CO,Arvada,60000,25,High,"High claim-to-premium ratio, Missing vendor",0,387
+TXN00004430,A00008314,PLC00000744,Life,VT,MD,Harwood,60000,25,High,"High claim-to-premium ratio, Missing vendor",5,1134
+TXN00009699,A00007429,PLC00005480,Life,GA,OK,Oklahoma City,60000,25,High,"High claim-to-premium ratio, Missing vendor",0,632
+TXN00008974,A00004038,PLC00003633,Life,VT,CT,Manchester,59000,25,High,"High claim-to-premium ratio, Missing vendor",2,1068
+TXN00004383,A00004163,PLC00007432,Life,OK,FL,Panama City Beach,58000,25,High,"High claim-to-premium ratio, Missing vendor",0,2804
+TXN00004205,A00000645,PLC00005572,Life,AL,CA,Mammoth Lakes,57000,25,High,"High claim-to-premium ratio, Missing vendor",3,289
+TXN00009527,A00003344,PLC00001912,Life,TN,CO,Arvada,57000,25,High,"High claim-to-premium ratio, Missing vendor",0,1712
+TXN00003514,A00007921,PLC00003189,Life,AR,CO,Arvada,54000,25,High,"High claim-to-premium ratio, Missing vendor",5,1307
+TXN00004862,A00006539,PLC00005878,Life,OK,KY,Prospect,52000,25,High,"High claim-to-premium ratio, Missing vendor",5,2601
+TXN00000573,A00008714,PLC00001806,Life,CO,MD,Severn,100000,20,High,"High claim-to-premium ratio, High-risk vendor",1,2746
+TXN00004641,A00002705,PLC00005330,Life,CA,AZ,Glendale,100000,20,High,"High claim-to-premium ratio, High-risk vendor",2,2739
+TXN00006897,A00000724,PLC00006363,Life,CA,AZ,Glendale,100000,20,High,"High claim-to-premium ratio, High-risk vendor",5,1804
+TXN00002383,A00005897,PLC00001037,Life,GA,MD,Pasadena,99000,20,High,"High claim-to-premium ratio, High-risk vendor",3,2400
+TXN00005959,A00009216,PLC00007547,Life,KY,FL,Panama City,99000,20,High,"High claim-to-premium ratio, High-risk vendor",0,2240
+TXN00000671,A00000688,PLC00002638,Life,AK,CA,Fresno,96000,20,High,"High claim-to-premium ratio, High-risk vendor",5,315
+TXN00002311,A00009085,PLC00007792,Life,AR,TN,Nashville,96000,20,High,"High claim-to-premium ratio, High-risk vendor",5,2386
+TXN00007849,A00009335,PLC00000192,Life,CA,DC,Washington,96000,20,High,"High claim-to-premium ratio, High-risk vendor",0,886
+TXN00005235,A00004619,PLC00008480,Life,VT,DC,Washington,95000,20,High,"High claim-to-premium ratio, High-risk vendor",5,822
+TXN00005432,A00009448,PLC00006901,Life,CA,KY,Jeffersontown,95000,20,High,"High claim-to-premium ratio, High-risk vendor",5,2646
+TXN00009694,A00005454,PLC00004081,Life,CA,TN,Nashville,95000,20,High,"High claim-to-premium ratio, High-risk vendor",5,1833
+TXN00009859,A00003953,PLC00003630,Life,CO,DC,Washington,94000,20,High,"High claim-to-premium ratio, High-risk vendor",3,2979
+TXN00005761,A00006604,PLC00001226,Life,CO,VT,Richmond,93000,20,High,"High claim-to-premium ratio, High-risk vendor",0,3548
+TXN00002293,A00005290,PLC00005236,Life,AL,GA,Savannah,92000,20,High,"High claim-to-premium ratio, High-risk vendor",1,2941
+TXN00005654,A00004409,PLC00003221,Life,CA,AL,Montgomery,92000,20,High,"High claim-to-premium ratio, High-risk vendor",5,3174
+TXN00009621,A00001901,PLC00001527,Life,CO,VT,Poultney,92000,20,High,"High claim-to-premium ratio, High-risk vendor",3,1604
+TXN00008460,A00007579,PLC00001113,Life,CO,VT,Rutland,91000,20,High,"High claim-to-premium ratio, High-risk vendor",5,2057
+TXN00000532,A00003104,PLC00001044,Life,MA,AR,Fayetteville,90000,20,High,"High claim-to-premium ratio, High-risk vendor",5,562
+TXN00008786,A00005687,PLC00009261,Life,CA,MA,Holbrook,90000,20,High,"High claim-to-premium ratio, High-risk vendor",5,2220
+TXN00003916,A00004185,PLC00003616,Life,CO,GA,Savannah,89000,20,High,"High claim-to-premium ratio, High-risk vendor",3,2332
+TXN00002218,A00003670,PLC00004648,Life,MD,GA,Savannah,88000,20,High,"High claim-to-premium ratio, High-risk vendor",2,335
+TXN00007193,A00004073,PLC00005777,Life,CT,FL,Panama City Beach,88000,20,High,"High claim-to-premium ratio, High-risk vendor",0,1415
+TXN00001183,A00005031,PLC00004662,Life,CT,CT,Manchester,87000,20,High,"High claim-to-premium ratio, High-risk vendor",5,1486
+TXN00007048,A00002745,PLC00008969,Life,DC,AR,Fayetteville,87000,20,High,"High claim-to-premium ratio, High-risk vendor",1,688
+TXN00009514,A00009456,PLC00005325,Life,AL,VT,Saint Albans City,87000,20,High,"High claim-to-premium ratio, High-risk vendor",5,3241
+TXN00000125,A00009892,PLC00003171,Life,AR,CA,Berkeley,86000,20,High,"High claim-to-premium ratio, High-risk vendor",0,3247
+TXN00000423,A00009813,PLC00005772,Life,CO,FL,Panama City,86000,20,High,"High claim-to-premium ratio, High-risk vendor",5,3354
+TXN00000506,A00002227,PLC00006637,Life,AR,AZ,Glendale,86000,20,High,"High claim-to-premium ratio, High-risk vendor",0,3343
+TXN00005424,A00004043,PLC00009910,Life,GA,FL,Panama City Beach,85000,20,High,"High claim-to-premium ratio, High-risk vendor",2,703
+TXN00009439,A00003293,PLC00007188,Life,AR,CA,Livermore,85000,20,High,"High claim-to-premium ratio, High-risk vendor",0,3045
+TXN00003064,A00002070,PLC00004742,Life,CT,CT,Manchester,84000,20,High,"High claim-to-premium ratio, High-risk vendor",5,3378
+TXN00008289,A00008252,PLC00000149,Life,KY,GA,Savannah,84000,20,High,"High claim-to-premium ratio, High-risk vendor",5,1626
+TXN00008442,A00005064,PLC00002185,Life,KY,MD,Glen Burnie,84000,20,High,"High claim-to-premium ratio, High-risk vendor",5,2566
+TXN00008524,A00004906,PLC00007241,Life,FL,FL,Panama City,84000,20,High,"High claim-to-premium ratio, High-risk vendor",5,952
+TXN00004941,A00008980,PLC00003076,Life,VT,MA,Marshfield,83000,20,High,"High claim-to-premium ratio, High-risk vendor",5,382
+TXN00003121,A00007896,PLC00002029,Life,CA,MD,Severn,82000,20,High,"High claim-to-premium ratio, High-risk vendor",2,974
+TXN00006983,A00001782,PLC00001779,Life,KY,GA,Savannah,82000,20,High,"High claim-to-premium ratio, High-risk vendor",0,2701
+TXN00009516,A00000422,PLC00001907,Life,CA,DC,Washington,82000,20,High,"High claim-to-premium ratio, High-risk vendor",3,978
+TXN00002840,A00000937,PLC00000142,Life,FL,CA,San Leandro,81000,20,High,"High claim-to-premium ratio, High-risk vendor",5,715
+TXN00009972,A00002887,PLC00003785,Life,DC,GA,Garden City,81000,20,High,"High claim-to-premium ratio, High-risk vendor",5,518
+TXN00002087,A00006839,PLC00000229,Life,TN,CO,Arvada,80000,20,High,"High claim-to-premium ratio, High-risk vendor",0,1755
+TXN00004803,A00007583,PLC00001419,Life,CO,CT,Manchester,78000,20,High,"High claim-to-premium ratio, High-risk vendor",3,3379
+TXN00007675,A00005738,PLC00004099,Life,AZ,OK,Oklahoma City,76000,20,High,"High claim-to-premium ratio, High-risk vendor",0,2655
+TXN00004070,A00002402,PLC00008807,Life,CT,MA,Holyoke,75000,20,High,"High claim-to-premium ratio, High-risk vendor",3,2843
+TXN00003471,A00003879,PLC00006178,Life,CO,DC,Washington,74000,20,High,"High claim-to-premium ratio, High-risk vendor",1,286
+TXN00008226,A00000196,PLC00007946,Life,DC,TN,Nashville,72000,20,High,"High claim-to-premium ratio, High-risk vendor",1,945
+TXN00006247,A00008301,PLC00009096,Life,AK,CA,Oakland,69000,20,High,"High claim-to-premium ratio, High-risk vendor",3,3161
+TXN00007357,A00003825,PLC00007386,Life,DC,AK,Anchorage,69000,20,High,"High claim-to-premium ratio, High-risk vendor",3,1209
+TXN00009467,A00005365,PLC00000889,Life,AL,OK,Del City,69000,20,High,"High claim-to-premium ratio, High-risk vendor",5,2207
+TXN00009019,A00002439,PLC00009892,Life,GA,AL,Montgomery,61000,20,High,"High claim-to-premium ratio, High-risk vendor",5,1538
+TXN00004116,A00009651,PLC00004290,Life,AL,DC,Washington,60000,20,High,"High claim-to-premium ratio, High-risk vendor",3,3581
+TXN00008600,A00006544,PLC00000340,Life,AL,KY,Louisville,58000,20,High,"High claim-to-premium ratio, High-risk vendor",0,1179
+TXN00004183,A00000291,PLC00000669,Life,CA,TN,Nashville,52000,20,High,"High claim-to-premium ratio, High-risk vendor",3,1762
